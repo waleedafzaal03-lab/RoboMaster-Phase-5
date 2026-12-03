@@ -1,0 +1,10 @@
+{
+  "stop_reason": "TARGET_REACHED",
+  "target_half_distance_m": 1.1180199885368347,
+  "start_tof_m": 2.0989999771118164,
+  "odom_forward_m": 1.1192641994833894,
+  "odom_lateral_m": 0.007241039622041506,
+  "heading_change_rad": 0.011170107212763666,
+  "last_tof_m": 0.953000009059906,
+  "elapsed_s": 20.362538245000906
+}

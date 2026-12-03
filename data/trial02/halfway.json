@@ -1,0 +1,7 @@
+{
+  "full_tag_frames": 50,
+  "mean_halfway_tof_m": 0.9494999945163727,
+  "odometry_forward_m": 1.1207311597813288,
+  "odometry_lateral_m": -5.3807034949920896e-05,
+  "heading_change_rad": -0.004188790204786408
+}

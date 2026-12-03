@@ -1,0 +1,23 @@
+{
+  "date_local": "2026-12-03T20:14:17",
+  "range_raw_m": 2.0985399770736692,
+  "camera_to_tof_forward_m": 0.1375,
+  "range_camera_m": 2.2360399770736694,
+  "target_half_drive_m": 1.1180199885368347,
+  "sigma_range_m": 0.10492699885368346,
+  "sigma_travel_m": 0.0125,
+  "sigma_relative_bearing_rad": 0.00225,
+  "odometry_start": {
+    "x_m": 4.44778,
+    "y_m": -0.62504,
+    "yaw_rad": -0.1284562329467826
+  },
+  "image": {
+    "width": 1280,
+    "height": 720,
+    "fx_px": 628.580379,
+    "cx_px": 638.021494
+  },
+  "tag_family": "DICT_APRILTAG_36h11",
+  "full_tag_frames": 50
+}
